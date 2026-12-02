@@ -20,6 +20,11 @@
           "description": "Train for the Windows help desk with lessons, command drills and support tickets. Hints come first, the answer shows after two misses, and missed tickets come back for review."
         },
         {
+          "name": "Bench Tech",
+          "slug": "bench-tech",
+          "description": "Study PC hardware and repair one chapter at a time: answered review sheets, flashcards, practice that shows the answer after two misses, step-order drills, and math drills for Ohm's law and hex."
+        },
+        {
           "name": "Algebra Workbook",
           "slug": "algebra-workbook",
           "description": "Work through college algebra: every lesson ends with a problem to try yourself, then generated practice with hints, spaced flashcards and review by topic."
