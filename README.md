@@ -56,6 +56,15 @@ I build these tools alongside my coursework. Each runs on its own and saves stud
       <sub>Train for the Windows help desk with lessons, command drills and support tickets. Hints come first, the answer shows after two misses, and missed tickets come back for review.</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://christianjkrantz.github.io/bench-tech/"><img src="https://christianjkrantz.github.io/assets/img/projects/bench-tech.jpg" alt="Bench Tech screenshot" width="100%"></a>
+      <br>
+      <strong><a href="https://christianjkrantz.github.io/bench-tech/">Bench Tech</a></strong> · <a href="https://github.com/ChristianJKrantz/bench-tech">repo</a>
+      <br>
+      <sub>Study PC hardware and repair one chapter at a time: answered review sheets, flashcards, practice that shows the answer after two misses, step-order drills, and math drills for Ohm's law and hex.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://christianjkrantz.github.io/algebra-workbook/"><img src="https://christianjkrantz.github.io/assets/img/projects/algebra-workbook.jpg" alt="Algebra Workbook screenshot" width="100%"></a>
       <br>
       <strong><a href="https://christianjkrantz.github.io/algebra-workbook/">Algebra Workbook</a></strong> · <a href="https://github.com/ChristianJKrantz/algebra-workbook">repo</a>
